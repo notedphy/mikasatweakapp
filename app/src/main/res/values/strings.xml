@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">MikasaTweak</string>
+    <string name="developer_name">anothernop</string>
+    
+    <!-- Navigation -->
+    <string name="nav_network_monitor">Network Monitor</string>
+    <string name="nav_dns_changer">DNS Changer</string>
+    <string name="nav_gpu_governor">GPU Governor</string>
+    <string name="nav_cpu_governor">CPU Governor</string>
+    <string name="nav_kernel_flasher">Kernel Flasher</string>
+    <string name="nav_script_runner">Script Runner</string>
+    <string name="nav_network_tweak">Network Tweak</string>
+    <string name="nav_tcp_changer">TCP Changer</string>
+    <string name="nav_about">About</string>
+    
+    <!-- Network Monitor -->
+    <string name="network_speed">Network Speed</string>
+    <string name="download_speed">Download</string>
+    <string name="upload_speed">Upload</string>
+    <string name="total_data">Total Data</string>
+    <string name="start_monitor">Start Monitor</string>
+    <string name="stop_monitor">Stop Monitor</string>
+    
+    <!-- DNS Changer -->
+    <string name="dns_servers">DNS Servers</string>
+    <string name="primary_dns">Primary DNS</string>
+    <string name="secondary_dns">Secondary DNS</string>
+    <string name="apply_dns">Apply DNS</string>
+    <string name="reset_dns">Reset DNS</string>
+    <string name="dns_google">Google DNS</string>
+    <string name="dns_cloudflare">Cloudflare DNS</string>
+    <string name="dns_opendns">OpenDNS</string>
+    
+    <!-- Governor Settings -->
+    <string name="current_governor">Current Governor</string>
+    <string name="available_governors">Available Governors</string>
+    <string name="apply_governor">Apply Governor</string>
+    <string name="cpu_frequencies">CPU Frequencies</string>
+    <string name="min_frequency">Min Frequency</string>
+    <string name="max_frequency">Max Frequency</string>
+    
+    <!-- Kernel Flasher -->
+    <string name="select_kernel">Select Kernel</string>
+    <string name="flash_kernel">Flash Kernel</string>
+    <string name="backup_kernel">Backup Current</string>
+    <string name="warning_kernel">⚠️ Warning: Flashing kernel can brick your device</string>
+    <string name="confirm_flash">Are you sure you want to flash this kernel?</string>
+    
+    <!-- Script Runner -->
+    <string name="select_script">Select Script</string>
+    <string name="run_script">Run Script</string>
+    <string name="script_output">Script Output</string>
+    <string name="clear_output">Clear Output</string>
+    
+    <!-- Network Tweak -->
+    <string name="network_optimization">Network Optimization</string>
+    <string name="buffer_size">Buffer Size</string>
+    <string name="congestion_control">Congestion Control</string>
+    <string name="apply_tweak">Apply Tweak</string>
+    
+    <!-- TCP Changer -->
+    <string name="tcp_settings">TCP Settings</string>
+    <string name="tcp_congestion">TCP Congestion</string>
+    <string name="tcp_window_scaling">TCP Window Scaling</string>
+    <string name="tcp_timestamps">TCP Timestamps</string>
+    
+    <!-- About -->
+    <string name="about_title">About MikasaTweak</string>
+    <string name="about_description">Advanced Android tweaking tool with root access - Inspired by Mikasa</string>
+    <string name="version">Version</string>
+    <string name="developer">Developer</string>
+    <string name="github">GitHub</string>
+    <string name="contact">Contact</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="loading">Loading...</string>
+    <string name="requires_root">Requires Root Access</string>
+    <string name="root_not_available">Root access not available</string>
+    <string name="grant_root">Please grant root access</string>
+</resources>
