@@ -1,0 +1,25 @@
+FROM openjdk:17-jdk-slim
+
+# Install required packages
+RUN apt-get update && apt-get install -y \
+    unzip \
+    wget \
+    curl \
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+# Set working directory
+WORKDIR /app
+
+# Copy project files
+COPY . .
+
+# Make gradlew executable
+RUN chmod +x gradlew
+
+# Set environment variables
+ENV JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+ENV PATH=$JAVA_HOME/bin:$PATH
+
+# Build commands
+CMD ["./gradlew", "build"]

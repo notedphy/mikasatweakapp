@@ -1,3 +1,15 @@
+# Changelog
+
+## [1.0.0] - 2024-10-22
+
+### Added
+- Initial release of MikasaTweak
+- Changed application name from Android Tweaks to MikasaTweak
+- Updated package name to `com.anothernop.mikasatweak`
+- Generated custom app icon with "MT" branding
+- Updated all UI themes to use MikasaTweak branding
+- Added Mikasa-inspired color scheme
+
 ### Features
 - 🌐 Real-time Network Monitor with live charts
 - 🔄 DNS Changer with preset and custom DNS servers
