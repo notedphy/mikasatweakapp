@@ -113,7 +113,7 @@ A comprehensive Android tweaking application with root access for advanced syste
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/notedphy/mikasatweakapp.git
+git clone https://github.com/anothernop/mikasatweak.git
 cd mikasatweak
 ```
 

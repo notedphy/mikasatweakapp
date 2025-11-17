@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  mikasatweak-build:
+    build:
+      context: .
+      dockerfile: Dockerfile.build
+    volumes:
+      - ./app/build:/app/app/build
+      - ./build:/app/build
+    command: ./gradlew assembleDebug testDebugUnitTest
